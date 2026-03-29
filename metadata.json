@@ -1,0 +1,5 @@
+{
+  "name": "HomeBlueprint Architect",
+  "description": "A grid-based floor plan designer for Home Assistant enthusiasts, featuring 0.5ft precision, multi-floor support, and electrical/wiring layout tools.",
+  "requestFramePermissions": []
+}
